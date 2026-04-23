@@ -36,3 +36,10 @@
 - comfee vs duux luchtontvochtiger
 - adsorptie of compressor luchtontvochtiger
 - luchtontvochtiger versus airco dry mode
+
+## Tool cluster
+
+- luchtontvochtiger capaciteit calculator
+- luchtontvochtiger capaciteit berekenen
+- welke luchtontvochtiger heb ik nodig
+- hoeveel liter per dag luchtontvochtiger

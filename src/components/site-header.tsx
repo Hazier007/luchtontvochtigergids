@@ -1,6 +1,10 @@
 import Link from "next/link";
 
 const navLinks = [
+  {
+    href: "/capaciteit-calculator",
+    label: "Calculator",
+  },
   { href: "/koopgids", label: "Koopgids" },
   { href: "/reviews", label: "Reviews" },
   { href: "/vergelijk", label: "Vergelijk" },

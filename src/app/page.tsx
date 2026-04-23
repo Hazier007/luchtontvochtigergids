@@ -38,6 +38,12 @@ export default function Home() {
         </p>
         <div className="mt-5 flex flex-wrap gap-3 text-sm">
           <Link
+            href="/capaciteit-calculator"
+            className="rounded-md bg-white px-4 py-2 font-medium text-sky-800"
+          >
+            Bereken je capaciteit
+          </Link>
+          <Link
             href="/koopgids"
             className="rounded-md bg-sky-700 px-4 py-2 font-medium text-white"
           >
@@ -50,6 +56,26 @@ export default function Home() {
             Bekijk productreviews
           </Link>
         </div>
+      </section>
+
+      <section className="mt-10 rounded-2xl border border-emerald-200 bg-emerald-50 p-6">
+        <p className="text-xs font-semibold uppercase tracking-wide text-emerald-800">
+          Gratis online tool
+        </p>
+        <h2 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900">
+          Luchtontvochtiger capaciteit calculator
+        </h2>
+        <p className="mt-3 max-w-3xl text-slate-700">
+          Bereken in enkele seconden hoeveel liter per dag jouw ontvochtiger moet
+          aankunnen op basis van ruimtegrootte, luchtvochtigheid en
+          vochtbelasting.
+        </p>
+        <Link
+          href="/capaciteit-calculator"
+          className="mt-4 inline-flex rounded-md bg-emerald-700 px-4 py-2 text-sm font-medium text-white"
+        >
+          Open de calculator
+        </Link>
       </section>
 
       <section className="mt-10">

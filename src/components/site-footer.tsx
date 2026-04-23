@@ -12,6 +12,12 @@ export function SiteFooter() {
           meerkost voor jou.
         </p>
         <div className="flex flex-wrap gap-4 text-slate-700">
+          <Link
+            href="/capaciteit-calculator"
+            className="hover:underline"
+          >
+            Capaciteit calculator
+          </Link>
           <Link href="/privacy" className="hover:underline">
             Privacy
           </Link>

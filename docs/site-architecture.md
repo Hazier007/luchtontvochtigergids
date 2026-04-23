@@ -7,6 +7,7 @@
 - `/koopgids` index + 9 detailpagina's
 - `/reviews` index + 6 detailpagina's
 - `/vergelijk` index + 4 detailpagina's
+- `/capaciteit-calculator` tool landing page
 - `/privacy`, `/cookies`, `/disclaimer`, `/contact`, `/over-ons`
 
 ## Paginatotaal
@@ -16,9 +17,10 @@
 - Koopgids: 10
 - Reviews: 7
 - Vergelijk: 5
+- Tool: 1
 - Legal/contact: 5
 
-**Totaal:** 34 indexeerbare pagina's
+**Totaal:** 35 indexeerbare pagina's
 
 ## Technische bouwblokken
 
