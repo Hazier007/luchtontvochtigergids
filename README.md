@@ -10,6 +10,7 @@ luchtontvochtigers.
   - `koopgids/*`
   - `reviews/*`
   - `vergelijk/*`
+- Gratis toolpagina: `capaciteit-calculator`
 - Affiliate links met merchant-specifieke tracking hooks
 - AdSense readiness: script + account meta + `public/ads.txt`
 - Indexatie readiness: `src/app/robots.ts` + `src/app/sitemap.ts`
@@ -43,4 +44,5 @@ affiliate-id.
 - `docs/niche-research.md`
 - `docs/keyword-research.md`
 - `docs/site-architecture.md`
+- `docs/tool-launch-plan.md`
 - `docs/gsc-submission-checklist.md`

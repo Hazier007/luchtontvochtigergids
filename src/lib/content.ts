@@ -360,6 +360,7 @@ export function getReviewBySlug(slug: string): ReviewEntry | undefined {
 
 export const coreStaticRoutes = [
   "/",
+  "/capaciteit-calculator",
   "/categorie",
   "/reviews",
   "/koopgids",
